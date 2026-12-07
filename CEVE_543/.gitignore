@@ -1,0 +1,12 @@
+# large inputs and derived data (recreated by run_all.sh; see README "Data")
+data/raw/
+data/processed/
+data/gauges/Historial Rainfall Data/
+
+# RainyDay runs and large intermediate NetCDF files (recreated by run_all.sh)
+results/
+
+# system and Python files
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,21 @@
+configuration,duration_h,T,depth_mm,change_pct
+Baseline,1,100,68.8,0.0
+Baseline,24,100,459.6,0.0
+Baseline,72,100,800.7,0.0
+Smaller domain,1,100,66.4,-3.5
+Smaller domain,24,100,494.9,7.7
+Smaller domain,72,100,893.9,11.6
+Larger domain,1,100,65.2,-5.3
+Larger domain,24,100,392.9,-14.5
+Larger domain,72,100,610.2,-23.8
+Harvey excluded,1,100,67.8,-1.4
+Harvey excluded,24,100,315.1,-31.4
+Harvey excluded,72,100,367.3,-54.1
+24-h ranked catalog,1,100,69.4,0.9
+24-h ranked catalog,24,100,412.9,-10.2
+Smaller catalog,1,100,68.8,0.0
+Smaller catalog,24,100,459.4,-0.0
+Smaller catalog,72,100,799.6,-0.1
+Larger catalog,1,100,68.8,0.1
+Larger catalog,24,100,460.4,0.2
+Larger catalog,72,100,798.2,-0.3

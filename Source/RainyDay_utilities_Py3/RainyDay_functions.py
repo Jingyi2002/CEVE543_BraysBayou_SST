@@ -870,7 +870,7 @@ def numba_multimask_calc(passrain_temp,trimmask,y,x,maskheight,maskwidth):
 
 
 # Added by Ashar on 2026-05-20: added T_orig, T_resampled, cc_rate for CC temperature scaling in point mode
-@jit(fastmath=True)
+# CEVE543 fix: no @jit here (dispatcher re-binds passrain 2D->3D; nopython numba cannot type it).
 def SSTalt_singlecell(passrain, sstx, ssty, trimmask, maskheight, maskwidth,
                       intensemean=None, intensestd=None, intensecorr=None,
                       homemean=None, homestd=None, durcheck=False,
@@ -1502,7 +1502,10 @@ def rastermask(shpname,rainprop,masktype='simple',dissolve=True,ngenfile=False,p
     
     if masktype=='simple':
         print('creating simple mask (0s and 1s)')
-        trans = from_origin(bndcoords[0], bndcoords[3], rainprop.spatialres[0], rainprop.spatialres[1])
+        # CEVE543 fix: subextent holds cell CENTRES (findsubbox); the raster origin must be the
+        # north-west CORNER of the first cell, otherwise the mask is shifted half a cell W and N.
+        trans = from_origin(bndcoords[0] - rainprop.spatialres[0]/2., bndcoords[3] + rainprop.spatialres[1]/2.,
+                            rainprop.spatialres[0], rainprop.spatialres[1])
         rastertemplate=np.ones((ydim,xdim),dtype='float32')
         
         memfile = MemoryFile()
@@ -1518,7 +1521,9 @@ def rastermask(shpname,rainprop,masktype='simple',dissolve=True,ngenfile=False,p
     elif masktype=="fraction":
         print('creating fractional mask (range from 0.0-1.0)')
         n=10
-        trans = from_origin(bndcoords[0], bndcoords[3], rainprop.spatialres[0]/np.float32(n), rainprop.spatialres[1]/np.float32(n))
+        # CEVE543 fix: same half-cell origin correction as above
+        trans = from_origin(bndcoords[0] - rainprop.spatialres[0]/2., bndcoords[3] + rainprop.spatialres[1]/2.,
+                            rainprop.spatialres[0]/np.float32(n), rainprop.spatialres[1]/np.float32(n))
         rastertemplate=np.ones((ydim,xdim),dtype='float32')
 
         memfile = MemoryFile()

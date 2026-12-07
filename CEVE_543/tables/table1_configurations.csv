@@ -1,0 +1,8 @@
+configuration,domain,ranking_duration_h,catalog_size,n_years,lambda_per_yr
+Baseline,D200,72,460,23,20.0
+Smaller domain,D100,72,460,23,20.0
+Larger domain,D300,72,460,23,20.0
+Harvey excluded,D200,72,458,23,19.91
+24-h ranked catalog,D200,24,460,23,20.0
+Smaller catalog,D200,72,230,23,10.0
+Larger catalog,D200,72,1000,23,43.48

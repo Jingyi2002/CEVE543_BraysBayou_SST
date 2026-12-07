@@ -2740,8 +2740,12 @@ if FreqAnalysis:
                     whichorigstorm[np.squeeze(sortstorms==i)]=modstormsno[i]+1
                 else:
                     continue
-                
-                
+
+            # CEVE543 addition: keep the parent catalog storm number (1-based file number, 0 = no storm)
+            # of every sorted synthetic annual maximum, before the return levels are reduced.
+            np.savez_compressed(fullpath+'/'+scenarioname+'_parentstorms.npz',sortrain=np.asarray(sortrain,dtype='float32'),
+                                parentstorm=whichorigstorm,returnperiod=returnperiod)
+
             if alllevels==False:
                 reducedlevind=[]
                 for i in range(0,len(speclevels)):

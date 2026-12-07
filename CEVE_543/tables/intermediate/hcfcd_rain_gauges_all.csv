@@ -1,0 +1,353 @@
+Site_Id,Location,sensor_id,Sensor Type,lon,lat,Agency,sensor,in_basin,dist_basin_km,dist_centroid_km
+100,100 Clear Lake 2nd Outlet @ SH 146,100,Rain Increment,-95.025513,29.554639,Harris County Flood Control District,100_100,False,39.42258559730086,54.291159972196276
+105,105 Marys Creek @ Winding Road,105,Rain Increment,-95.217353,29.543475,Harris County Flood Control District,105_105,False,23.222577988312345,37.29156989686912
+110,110 Clear Creek @ I-45,110,Rain Increment,-95.11667,29.50834,Harris County Flood Control District,110_110,False,33.518516166121366,47.782416910722425
+115,115 Cowart Creek @ Baker Road,115,Rain Increment,-95.222531,29.513234,Harris County Flood Control District,115_115,False,24.95326872598065,38.42772069872244
+120,120 Clear Creek @ FM 528,120,Rain Increment,-95.179061,29.517555,Harris County Flood Control District,120_120,False,27.914766666723068,41.894003182498075
+125,125 Chigger Creek @ Windsong Lane,125,Rain Increment,-95.223522,29.495189,Harris County Flood Control District,125_125,False,26.282251339111003,39.40005415140036
+130,130 Clear Creek @ Bay Area Boulevard,130,Rain Increment,-95.159806,29.497498,Harris County Flood Control District,130_130,False,30.740912284257742,44.58213831051904
+135,135 Clear Creek @ FM 2351,135,Rain Increment,-95.196775,29.542461,Harris County Flood Control District,135_135,False,24.931471762959188,39.1456995976274
+140,140 Turkey Creek @ FM 1959,140,Rain Increment,-95.187552,29.583903,Harris County Flood Control District,140_140,False,23.563362293093537,38.32037056633312
+145,145 Clear Creek @ FM 1959,145,Rain Increment,-95.215939,29.557717,Harris County Flood Control District,145_145,False,22.454301752374583,36.76122983023478
+150,150 Clear Creek @ Country Club Drive,150,Rain Increment,-95.252279,29.555872,Harris County Flood Control District,150_150,False,19.689486472117586,33.64545268076806
+160,160 Beamer Ditch @ Hughes Road,160,Rain Increment,-95.222089,29.591725,Harris County Flood Control District,160_160,False,20.146625454734508,34.869207657568346
+170,170 Clear Creek @ Nassau Bay,170,Rain Increment,-95.091224,29.534116,Harris County Flood Control District,170_170,False,34.338029550070665,48.954795281844234
+175,175 Clear Creek @ Pearland Parkway,175,Rain Increment,-95.266054,29.594175,Harris County Flood Control District,175_175,False,16.212281071231867,30.752592180763813
+180,180 Clear Creek @ Mykawa Road,180,Rain Increment,-95.297345,29.596694,Harris County Flood Control District,180_180,False,13.486730384824853,27.818566171909346
+190,190 Clear Creek @ SH 288,190,Rain Increment,-95.385728,29.585343,Harris County Flood Control District,190_190,False,9.234749291319176,20.768599801349218
+200,200 Taylor Lake @ Nasa Road 1,200,Rain Increment,-95.053834,29.565371,Harris County Flood Control District,200_200,False,36.444268881301426,51.32614656759501
+210,210 Armand Bayou @ Pasadena Lake (Nasa Road 1),210,Rain Increment,-95.070795,29.564191,Harris County Flood Control District,210_210,False,34.92505597708976,49.78106374517944
+220,220 Armand Bayou @ Genoa-Red Bluff Road,220,Rain Increment,-95.114485,29.633755,Harris County Flood Control District,220_220,False,29.04172825290277,44.006416800663615
+230,230 Big Island Slough @ Fairmont Parkway,230,Rain Increment,-95.076001,29.651497,Harris County Flood Control District,230_230,False,32.58835939094094,47.48436799448383
+240,240 Little Vince Bayou @ Burke Road,240,Rain Increment,-95.183473,29.683502,Harris County Flood Control District,240_240,False,22.139632994286046,36.898821519010596
+245,245 Armand Bayou @ Space Center Boulevard,245,Rain Increment,-95.1442238,29.6634643,Harris County Flood Control District,245_245,False,25.945061229932165,40.79363149071365
+250,250 Horsepen Bayou @ Bay Area Boulevard,250,Rain Increment,-95.103438,29.583671,Harris County Flood Control District,250_250,False,31.250653712649836,46.15602373149692
+270,270 Willow Spring Bayou @ Fairmont Parkway,270,Rain Increment,-95.110027,29.650747,Harris County Flood Control District,270_270,False,29.30258274933795,44.21152805726343
+310,310 Berry Bayou @ Nevada Avenue,310,Rain Increment,-95.228933,29.656295,Harris County Flood Control District,310_310,False,17.772166945820654,32.695648394651144
+320,320 Berry Bayou @ Forest Oaks Boulevard,320,Rain Increment,-95.243682,29.676469,Harris County Flood Control District,320_320,False,16.31213698501812,31.096383751531693
+340,340 Sims Bayou @ Telephone Road,340,Rain Increment,-95.289014,29.674494,Harris County Flood Control District,340_340,False,11.923495385923358,26.724847193319395
+360,360 Sims Bayou @ Martin Luther King Road,360,Rain Increment,-95.336798,29.644783,Harris County Flood Control District,360_360,False,7.651410678682196,22.586050477398434
+370,370 Sims Bayou @ SH 288,370,Rain Increment,-95.386657,29.632178,Harris County Flood Control District,370_370,False,4.444429740219439,18.332107712103767
+380,380 Sims Bayou @ Hiram Clarke Rd,380,Rain Increment,-95.445887,29.619293,Harris County Flood Control District,380_380,False,3.596475576889328,13.830386420977073
+400,400 Harris Gully @ South McGregor Way,400,Rain Increment,-95.391914,29.707796,Harris County Flood Control District,400_400,False,1.9598058060253158,16.847607233718847
+405,405 Brays Bayou @ Martin Luther King Blvd,405,Rain Increment,-95.339294,29.714667,Harris County Flood Control District,405_405,False,7.052495541371718,21.99620331385016
+410,410 Brays Bayou @ Lawndale Street,410,Rain Increment,-95.305332,29.722625,Harris County Flood Control District,410_410,False,10.338615762658481,25.373748993872933
+420,420 Brays Bayou @ South Main Street,420,Rain Increment,-95.412138,29.697018,Harris County Flood Control District,420_420,False,0.0022603836118804924,14.785630202611724
+430,430 Brays Bayou @ Stella Link Road,430,Rain Increment,-95.439914,29.690953,Harris County Flood Control District,430_430,True,0.0,12.070659036803006
+435,435 Willow Water Hole @ Willowbend Boulevard,435,Rain Increment,-95.460008,29.664477,Harris County Flood Control District,435_435,True,0.0,10.473243337048073
+440,440 Brays Bayou @ Rice Avenue,440,Rain Increment,-95.467271,29.678605,Harris County Flood Control District,440_440,True,0.0,9.485881750958379
+445,445 Willow Water Hole @ Landsdowne Drive,445,Rain Increment,-95.4867,29.65023,Harris County Flood Control District,445_445,True,0.0,8.661173607917302
+460,460 Brays Bayou @ Gessner Road,460,Rain Increment,-95.527994,29.672371,Harris County Flood Control District,460_460,True,0.0,3.9752460181023865
+465,465 Brays Bayou @ Beltway 8,465,Rain Increment,-95.556599,29.695066,Harris County Flood Control District,465_465,True,0.0,1.0478560158726535
+470,470 Brays Bayou @ Belle Park Drive,470,Rain Increment,-95.5825,29.709284,Harris County Flood Control District,470_470,True,0.0,2.870969745185924
+475,475 Brays Bayou @ Bellaire Boulevard,475,Rain Increment,-95.566081,29.70391,Harris County Flood Control District,475_475,True,0.0,1.696687285016029
+480,480 Keegans Bayou @ Roark Road,480,Rain Increment,-95.562488,29.656136,Harris County Flood Control District,480_480,True,0.0,3.6127961216140365
+485,485 Brays Bayou @ SH 6,485,Rain Increment,-95.643933,29.715071,Harris County Flood Control District,485_485,True,0.0,8.222860220808872
+490,490 Keegans Bayou @ Keegan Road,490,Rain Increment,-95.594888,29.665949,Harris County Flood Control District,490_490,True,0.0,3.8689672877471524
+495,495 Keegans Bayou @ Rocky Valley,495,Rain Increment,-95.649195,29.678422,Harris County Flood Control District,495_495,True,0.0,8.273184338484207
+510,510 Harris County Flood Control @ Brookhollow,510,Rain Increment,-95.452383,29.806225,Harris County Flood Control District,510_510,False,6.7222285712772525,16.9630265031412
+520,520 White Oak Bayou @ Heights Boulevard,520,Rain Increment,-95.397145,29.774876,Harris County Flood Control District,520_520,False,2.7861633708323015,18.81154734553305
+530,530 White Oak Bayou @ Ella Boulevard,530,Rain Increment,-95.429368,29.803438,Harris County Flood Control District,530_530,False,5.693621539874508,18.250703862280144
+535,535 White Oak Bayou @ Pinemont Drive,535,Rain Increment,-95.458339,29.840915,Harris County Flood Control District,535_535,False,10.485947602371072,19.763878521505042
+540,540 White Oak Bayou @ Alabonson Road,540,Rain Increment,-95.480366,29.870424,Harris County Flood Control District,540_540,False,14.329480880809419,21.737703150074676
+545,545 White Oak Bayou @ Fairbanks North Houston Road,545,Rain Increment,-95.524522,29.877297,Harris County Flood Control District,545_545,False,16.41724580333994,21.27226785942866
+550,550 White Oak Bayou @ Lakeview Drive,550,Rain Increment,-95.556185,29.887358,Harris County Flood Control District,550_550,False,16.070809101129,22.047460260629645
+555,555 White Oak Bayou @ Jones Road,555,Rain Increment,-95.584556,29.917687,Harris County Flood Control District,555_555,False,18.117311758516422,25.469466008454795
+560,560 Little White Oak Bayou @ Trimble Street,560,Rain Increment,-95.367817,29.792956,Harris County Flood Control District,560_560,False,6.132085848796649,22.274899454346144
+570,570 Little White Oak Bayou @ Tidwell Road,570,Rain Increment,-95.399729,29.845139,Harris County Flood Control District,570_570,False,10.238971389405874,23.56495220952741
+575,575 White Oak Bayou @ Tidwell Road,575,Rain Increment,-95.460193,29.846237,Harris County Flood Control District,575_575,False,11.100712265802365,20.179822583196003
+580,580 Brickhouse Gully @ Costa Rica Road,580,Rain Increment,-95.469019,29.827664,Harris County Flood Control District,580_580,False,9.558902162136157,17.972294097990748
+582,582 Brickhouse Gully @ Hollister,582,Rain Increment,-95.509149,29.823918,Harris County Flood Control District,582_582,False,10.898790637261566,15.927073943584672
+585,585 Vogel Creek @ Victory Drive,585,Rain Increment,-95.4692,29.868133,Harris County Flood Control District,585_585,False,13.679131938562252,21.934246476893765
+590,590 Cole Creek @ Deihl Road,590,Rain Increment,-95.487669,29.850893,Harris County Flood Control District,590_590,False,12.678433701666632,19.465994673064404
+595,595 Vogel Creek @ Gulf Bank Road,595,Rain Increment,-95.467416,29.883128,Harris County Flood Control District,595_595,False,15.18797601262424,23.52134655595894
+605,605 Taylor Lake @ Port Road,605,Rain Increment,-95.039618,29.603818,Harris County Flood Control District,605_605,False,36.72491061037067,51.70252363901866
+610,610 Taylors Bayou @ Shoreacres Boulevard,610,Rain Increment,-95.021669,29.619923,Harris County Flood Control District,610_610,False,38.15393836663478,53.12297448169958
+620,620 Little Cedar Bayou @ 8th Street,620,Rain Increment,-95.027295,29.650057,Harris County Flood Control District,620_620,False,37.30680153819935,52.19672007518352
+640,640 Lateral @ Sens Road,640,Rain Increment,-95.046849,29.683451,Harris County Flood Control District,640_640,False,35.36512449464191,50.122881292710346
+650,650 Patricks Bayou @ East 8th Street,650,Rain Increment,-95.1175924,29.7051518,Harris County Flood Control District,650_650,False,28.51097763785967,43.30565508481015
+660,660 Boggy Bayou @ San Augustine Street,660,Rain Increment,-95.145048,29.690669,Harris County Flood Control District,660_660,False,25.8574945503256,40.61316014057655
+710,710 San Jacinto River @ Rio Villa,710,Rain Increment,-95.077694,29.829041,Harris County Flood Control District,710_710,False,33.41333190972863,49.6046328471579
+720,720 San Jacinto River @ US 90,720,Rain Increment,-95.093111,29.876372,Harris County Flood Control District,720_720,False,33.72388659442047,50.12266239356438
+740,740 Lake Houston @ FM 1960,740,Rain Increment,-95.121011,30.0166,Harris County Flood Control District,740_740,False,40.52925564423779,56.21252549262356
+750,750 Lake Houston Dam Spillway,750,Rain Increment,-95.141641,29.916112,Harris County Flood Control District,750_750,False,31.76673160511057,48.04661968047183
+755,755 San Jacinto River @ Lake Houston Pkwy,755,Rain Increment,-95.175246,30.03041,Harris County Flood Control District,755_755,False,38.300724829489454,53.399193884656526
+760,760 San Jacinto River @ US 59,760,Rain Increment,-95.257999,30.026775,Harris County Flood Control District,760_760,False,33.76907205023853,47.78441282343727
+765,765 San Jacinto River @ SH 99,765,Rain Increment,-95.338411,30.141156,Harris County Flood Control District,765_765,False,43.57612373954496,54.72298807945447
+770,770 San Jacinto River @ SH 242,770,Rain Increment,-95.397854,30.210437,Harris County Flood Control District,770_770,False,50.69197096010208,60.05471208282159
+774,774 Lake Creek @ Sendera Ranch Drive,774,Rain Increment,-95.563715,30.257742,Harris County Flood Control District,774_774,False,55.541907589339296,63.1056167839941
+776,776 Lake Creek @ SH 149,776,Rain Increment,-95.705271,30.280432,Harris County Flood Control District,776_776,False,57.963370705630595,67.01569847389526
+777,777 Caney Creek @ US 59,777,Rain Increment,-95.21084,30.16165,Harris County Flood Control District,777_777,False,49.25825157653012,62.590300388740154
+778,778 Caney Creek @ Firetower Road,778,Rain Increment,-95.25534,30.20463,Harris County Flood Control District,778_778,False,52.267413498903515,64.53413861963871
+780,780 Caney Creek @ FM 2090,780,Rain Increment,-95.302114,30.259784,Harris County Flood Control District,780_780,False,57.13913139793937,68.20753710364754
+781,781 Peach Creek @ SH 99,781,Rain Increment,-95.171311,30.147717,Harris County Flood Control District,781_781,False,49.51634413084644,63.50936859363407
+782,782 Peach Creek @ Roman Forest Boulevard,782,Rain Increment,-95.177263,30.172747,Harris County Flood Control District,782_782,False,51.72713808592521,65.42161967519363
+785,785 Peach Creek @ FM 2090,785,Rain Increment,-95.168007,30.232609,Harris County Flood Control District,785_785,False,58.119608896842536,71.43776466131985
+790,790 East Fork San Jacinto @ SH 99,790,Rain Increment,-95.123827,30.146188,Harris County Flood Control District,790_790,False,51.684401517217566,66.22371352904466
+795,795 East Fork San Jacinto @ FM 2090,795,Rain Increment,-95.10292,30.214124,Harris County Flood Control District,795_795,False,59.159594569411816,73.35646891472301
+796,796 East Fork San Jacinto @ SH 105,796,Rain Increment,-95.103889,30.336389,Harris County Flood Control District,796_796,False,71.14661523953022,84.46233806134697
+820,820 Hunting Bayou @ I-10,820,Rain Increment,-95.227954,29.771615,Harris County Flood Control District,820_820,False,17.933300993983128,33.84766445758119
+830,830 Hunting Bayou @ Loop 610 East,830,Rain Increment,-95.267971,29.793569,Harris County Flood Control District,830_830,False,14.639859414516229,30.96634733890638
+840,840 Hunting Bayou @ Lockwood Drive,840,Rain Increment,-95.310118,29.808314,Harris County Flood Control District,840_840,False,11.59476155547836,27.966055030225117
+910,910 Vince Bayou @ Fairmont Parkway,910,Rain Increment,-95.192053,29.651718,Harris County Flood Control District,910_910,False,21.369062248222594,36.30138373627655
+920,920 Vince Bayou @ West Ellaine Avenue,920,Rain Increment,-95.21614,29.694493,Harris County Flood Control District,920_920,False,18.975181204304874,33.73643745680187
+940,940 Little Vince Bayou @ Jackson Avenue,940,Rain Increment,-95.200141,29.705491,Harris County Flood Control District,940_940,False,20.52157620520885,35.326300913352135
+1000,1000 Houston Transtar,1000,Rain Increment,-95.439563,29.782684,Harris County Flood Control District,1000_1000,False,3.8341900841849226,15.968888422258852
+1020,1020 NRG Park,1020,Rain Increment,-95.408197,29.679054,Harris County Flood Control District,1020_1020,False,0.38386155027453117,15.176945416063838
+1040,1040 Spring Creek @ FM 2978,1040,Rain Increment,-95.596571,30.134077,Harris County Flood Control District,1040_1040,False,41.55696172129343,49.488944137463804
+1050,1050 Spring Creek @ I-45,1050,Rain Increment,-95.436785,30.109633,Harris County Flood Control District,1050_1050,False,39.56753660642875,48.28420907744399
+1052,1052 Mill Creek @ FM 149,1052,Rain Increment,-95.681837,30.185636,Harris County Flood Control District,1052_1052,False,47.2748131382542,56.26324928223378
+1053,1053 Dry Creek @ FM 2978,1053,Rain Increment,-95.600909,30.175359,Harris County Flood Control District,1053_1053,False,46.08162934382631,54.08434379573062
+1054,1054 Mill Creek @ FM 1486,1054,Rain Increment,-95.770421,30.238181,Harris County Flood Control District,1054_1054,False,54.43738262878594,64.10017682738886
+1055,1055 Bear Branch @ Kuykendahl,1055,Rain Increment,-95.535489,30.196484,Harris County Flood Control District,1055_1055,False,49.286473279214476,56.38183367834191
+1056,1056 Mill Creek @ FM 1774,1056,Rain Increment,-95.835022,30.298096,Harris County Flood Control District,1056_1056,False,62.52329015647726,72.45380165464589
+1060,1060 Spring Creek @ Kuykendahl Road,1060,Rain Increment,-95.541396,30.170279,Harris County Flood Control District,1060_1060,False,46.32544873324253,53.45285670006862
+1070,1070 Spring Creek @ SH 249,1070,Rain Increment,-95.646199,30.119036,Harris County Flood Control District,1070_1070,False,39.70568795603771,48.37234960638575
+1072,1072 Walnut Creek @ Nichols Sawmill,1072,Rain Increment,-95.752812,30.143696,Harris County Flood Control District,1072_1072,False,43.861217642224574,53.63843460392941
+1074,1074 Walnut Creek @ Joseph Road,1074,Rain Increment,-95.809912,30.178866,Harris County Flood Control District,1074_1074,False,49.22241280955258,59.30365403409008
+1075,1075 Tomball Repeater,1075,Rain Increment,-95.6573377,30.0964515,Harris County Flood Control District,1075_1075,False,37.24053677713408,46.10060927100566
+1076,1076 Birch Creek @ Riley Road,1076,Rain Increment,-95.839529,30.237906,Harris County Flood Control District,1076_1076,False,56.351833873838984,66.44649566770828
+1080,1080 Spring Creek @ Decker Prairie-Rosehill Road,1080,Rain Increment,-95.702029,30.099319,Harris County Flood Control District,1080_1080,False,38.019868190478505,47.43686523755433
+1084,1084 Threemile Creek @ Joseph Road,1084,Rain Increment,-95.863216,30.152994,Harris County Flood Control District,1084_1084,False,48.60926266373384,59.02601586233901
+1086,1086 Threemile Creek @ FM 362,1086,Rain Increment,-95.933637,30.193345,Harris County Flood Control District,1086_1086,False,55.80295145925858,66.35888665641714
+1090,1090 Spring Creek @ Hegar Road,1090,Rain Increment,-95.841879,30.085697,Harris County Flood Control District,1090_1090,False,41.043104706212134,51.544911406233346
+1110,1110 Cypress Creek @ Cypresswood Drive,1110,Rain Increment,-95.330033,30.031016,Harris County Flood Control District,1110_1110,False,31.784124383486088,44.213078060489906
+1115,1115 Cypress Creek @ Inverness Forest,1115,Rain Increment,-95.409868,30.034738,Harris County Flood Control District,1115_1115,False,31.191905449183693,41.18380135857502
+1120,1120 Cypress Creek @ I-45,1120,Rain Increment,-95.428694,30.036344,Harris County Flood Control District,1120_1120,False,31.409995818889936,40.72741589266932
+1130,1130 Cypress Creek @ Kuykendahl Road,1130,Rain Increment,-95.475879,30.023755,Harris County Flood Control District,1130_1130,False,30.532752054163513,38.132799290770755
+1140,1140 Cypress Creek @ Stuebner-Airline Road,1140,Rain Increment,-95.511647,30.006281,Harris County Flood Control District,1140_1140,False,29.495597291215667,35.58907685118113
+1150,1150 Cypress Creek @ SH 249,1150,Rain Increment,-95.569924,29.985654,Harris County Flood Control District,1150_1150,False,25.756777565911417,32.936876877943504
+1160,1160 Cypress Creek @ Grant Road,1160,Rain Increment,-95.598483,29.973483,Harris County Flood Control District,1160_1160,False,23.861613087112982,31.753221316234306
+1165,1165 Cypress Creek @ Eldridge Parkway N.,1165,Rain Increment,-95.607313,29.966194,Harris County Flood Control District,1165_1165,False,22.93862573947682,31.051536039515586
+1170,1170 Cypress Creek @ Huffmeister Road,1170,Rain Increment,-95.631215,29.961554,Harris County Flood Control District,1170_1170,False,22.24244676537737,30.939526038103462
+1175,1175 Cypress Creek @ US 290,1175,Rain Increment,-95.6782,29.95686,Harris County Flood Control District,1175_1175,False,22.059785678870135,31.705714651472036
+1180,1180 Cypress Creek @ Katy-Hockley Road,1180,Rain Increment,-95.808312,29.950388,Harris County Flood Control District,1180_1180,False,26.688145364690644,37.38982979930965
+1185,1185 Cypress Creek @ Sharp Road,1185,Rain Increment,-95.840178,29.921049,Harris County Flood Control District,1185_1185,False,24.339466644362133,37.07715887890026
+1186,1186 Live Oak Creek @ Penick Road,1186,Rain Increment,-95.924128,29.948015,Harris County Flood Control District,1186_1186,False,29.72354584038981,45.12623389317535
+1190,1190 Little Mound Creek @ Mathis Road,1190,Rain Increment,-95.907953,30.005339,Harris County Flood Control District,1190_1190,False,35.08650575598371,48.327085205759616
+1195,1195 Mound Creek @ FM 362,1195,Rain Increment,-95.936264,30.043079,Harris County Flood Control District,1195_1195,False,39.93359714025465,53.25221017368972
+1210,1210 Little Cypress Creek @ Kluge Road,1210,Rain Increment,-95.630248,29.977553,Harris County Flood Control District,1210_1210,False,24.018663415947664,32.658464250419506
+1220,1220 Little Cypress Creek @ Cypress Rosehill Road,1220,Rain Increment,-95.697286,30.01593,Harris County Flood Control District,1220_1220,False,28.840756456009903,38.492662058232895
+1230,1230 Little Cypress Creek @ Becker Road,1230,Rain Increment,-95.799237,30.027473,Harris County Flood Control District,1230_1230,False,33.40652094683104,43.88975452022689
+1320,1320 Willow Creek @ Kuykendahl Road,1320,Rain Increment,-95.546382,30.105339,Harris County Flood Control District,1320_1320,False,39.18709267476159,46.238046481634946
+1340,1340 Willow Creek @ SH 249,1340,Rain Increment,-95.6198277,30.0627283,Harris County Flood Control District,1340_1340,False,33.49833161384224,41.82279491824075
+1420,1420 Carpenters Bayou @ I-10,1420,Rain Increment,-95.149022,29.771535,Harris County Flood Control District,1420_1420,False,25.533731890258792,41.24807700265308
+1440,1440 Carpenters Bayou @ Wallisville Road,1440,Rain Increment,-95.158445,29.809924,Harris County Flood Control District,1440_1440,False,25.325261646117177,41.528937075047956
+1460,1460 Carpenters Bayou @ US 90,1460,Rain Increment,-95.160484,29.838598,Harris County Flood Control District,1460_1460,False,26.105376651432774,42.47763564392093
+1470,1470 Sheldon Reservoir @ Garrett Road,1470,Rain Increment,-95.187485,29.883123,Harris County Flood Control District,1470_1470,False,26.05010396536666,42.36638884673374
+1520,1520 Goose Creek @ SH 99,1520,Rain Increment,-94.990514,29.713447,Harris County Flood Control District,1520_1520,False,40.806040555144925,55.63211826941981
+1540,1540 Goose Creek @ Baker Road,1540,Rain Increment,-94.999611,29.770944,Harris County Flood Control District,1540_1540,False,39.953745758498556,55.424081399969666
+1550,1550 Goose Creek @ I-10,1550,Rain Increment,-95.004504,29.800736,Harris County Flood Control District,1550_1550,False,39.77469384825592,55.59312479215814
+1600,1600 Greens Bayou @ Mount Houston Parkway,1600,Rain Increment,-95.237623,29.891907,Harris County Flood Control District,1600_1600,False,22.813524728072093,38.82817631020148
+1610,1610 Greens Bayou @ Normandy Street,1610,Rain Increment,-95.206451,29.776023,Harris County Flood Control District,1610_1610,False,20.056214028578527,35.98224470486282
+1620,1620 Greens Bayou @ Ley Road,1620,Rain Increment,-95.233773,29.837012,Harris County Flood Control District,1620_1620,False,19.5824425017751,35.98041106118052
+1630,1630 Garners Bayou @ Beltway 8,1630,Rain Increment,-95.233574,29.933648,Harris County Flood Control District,1630_1630,False,26.405002885219943,41.97773296510168
+1640,1640 Greens Bayou @ US 59,1640,Rain Increment,-95.306565,29.91791,Harris County Flood Control District,1640_1640,False,20.899063686461123,35.61702486150765
+1645,1645 Greens Bayou @ Beltway 8,1645,Rain Increment,-95.34932,29.938692,Harris County Flood Control District,1645_1645,False,21.420315035983126,34.66634669731841
+1650,1650 Garners Bayou @ Rankin Road,1650,Rain Increment,-95.271954,29.965025,Harris County Flood Control District,1650_1650,False,27.092392043877815,41.70436994839793
+1655,1655 North Fork Greens Bayou @ Ella,1655,Rain Increment,-95.435011,29.972595,Harris County Flood Control District,1655_1655,False,24.40008636345644,33.88339407226086
+1660,1660 Greens Bayou @ Knobcrest Drive,1660,Rain Increment,-95.416142,29.956166,Harris County Flood Control District,1660_1660,False,22.48222683141281,32.95057903270066
+1665,1665 Greens Bayou @ Bammel N Houston Road,1665,Rain Increment,-95.498006,29.948488,Harris County Flood Control District,1665_1665,False,23.00214829278266,29.52082432977669
+1670,1670 Greens Bayou @ Cutten Road,1670,Rain Increment,-95.51941,29.948972,Harris County Flood Control District,1670_1670,False,23.77143516153631,29.19297393726084
+1675,1675 Halls Bayou @ Tidwell Road,1675,Rain Increment,-95.282843,29.849306,Harris County Flood Control District,1675_1675,False,16.412611882256755,32.556791632489585
+1680,1680 Halls Bayou @ Jensen Drive,1680,Rain Increment,-95.334883,29.861698,Harris County Flood Control District,1680_1680,False,14.139824038069962,29.354771174567926
+1685,1685 Greens Bayou @ Tidwell Road,1685,Rain Increment,-95.229007,29.849798,Harris County Flood Control District,1685_1685,False,20.684016793019918,37.05159673463787
+1690,1690 Halls Bayou @ Airline Drive,1690,Rain Increment,-95.396717,29.892682,Harris County Flood Control District,1690_1690,False,15.511718875385293,27.843896998533904
+1695,1695 P138 @ Aldine Westfield Road,1695,Rain Increment,-95.355514,29.917302,Harris County Flood Control District,1695_1695,False,18.976646447189513,32.42516326748501
+1710,1710 Cedar Bayou @ SH 99,1710,Rain Increment,-94.942738,29.719713,Harris County Flood Control District,1710_1710,False,45.42631494448019,60.284395299784535
+1720,1720 Cedar Bayou @ SH 146,1720,Rain Increment,-94.916822,29.769851,Harris County Flood Control District,1720_1720,False,47.94867604673774,63.321405206032644
+1725,1725 Smith Gully @ SH 146,1725,Rain Increment,-94.897975,29.826742,Harris County Flood Control District,1725_1725,False,50.38270753093354,66.2757660150807
+1730,1730 Cedar Bayou @ FM 1942,1730,Rain Increment,-94.947525,29.849395,Harris County Flood Control District,1730_1730,False,46.16924262716194,62.2877738666029
+1740,1740 Cedar Bayou @ US 90,1740,Rain Increment,-94.985937,29.97209,Harris County Flood Control District,1740_1740,False,47.79229483588844,64.15749460996423
+1745,1745 Cedar Bayou @ FM 1960,1745,Rain Increment,-95.0544,30.0361,Harris County Flood Control District,1745_1745,False,46.654476832200885,62.56660738322115
+1840,1840 Gum Gully @ Diamond Head Boulevard,1840,Rain Increment,-95.09085,29.910874,Harris County Flood Control District,1840_1840,False,35.62880224652874,52.01353238075867
+1930,1930 Huffman Repeater,1930,Rain Increment,-95.071238,30.035831,Harris County Flood Control District,1930_1930,False,45.44227961823646,61.27413648015963
+1940,1940 Luce Bayou @ FM 2100,1940,Rain Increment,-95.098243,30.066797,Harris County Flood Control District,1940_1940,False,46.11381675051897,61.546879208350596
+1950,1950 Luce Bayou @ SH 99,1950,Rain Increment,-95.049547,30.125826,Harris County Flood Control District,1950_1950,False,54.135553517310285,69.4568017747382
+1960,1960 Luce Bayou @ SH 321,1960,Rain Increment,-94.9398897,30.180512,Harris County Flood Control District,1960_1960,False,65.7293304797555,81.31765548110018
+1975,1975 Tarkington Bayou @ SH 105,1975,Rain Increment,-95.0436996,30.3212885,Harris County Flood Control District,1975_1975,False,72.29962883431196,86.29273554241057
+2010,2010 Barker Dam,2010,Rain Increment,-95.6466,29.7707,Harris County Flood Control District,2010_2010,False,1.3610503042489492,12.074458316553203
+2015,2015 Clodine Ditch @ Grand Mission Blvd,2015,Rain Increment,-95.717648,29.694303,Harris County Flood Control District,2015_2015,True,0.0,14.835316442752879
+2020,2020 Mason Creek @ Prince Creek Drive,2020,Rain Increment,-95.728164,29.76716,Harris County Flood Control District,2020_2020,False,6.709355594824893,18.06938363620774
+2025,2025 Buffalo Bayou @ Peek Road,2025,Rain Increment,-95.767445,29.722212,Harris County Flood Control District,2025_2025,False,2.0276686601929623,19.9903776506479
+2030,2030 Buffalo Bayou @ Greenbusch Road,2030,Rain Increment,-95.807036,29.743106,Harris County Flood Control District,2030_2030,False,4.421570062592981,24.23584572319734
+2040,2040 Buffalo Bayou @ US 90,2040,Rain Increment,-95.827024,29.785685,Harris County Flood Control District,2040_2040,False,9.500270845612533,27.58614499507759
+2050,2050 Cane Island Branch @ Clay Road,2050,Rain Increment,-95.836824,29.831083,Harris County Flood Control District,2050_2050,False,14.59302931819954,30.715664782546032
+2060,2060 Willow Fork Creek @ Pederson Road,2060,Rain Increment,-95.880975,29.770608,Harris County Flood Control District,2060_2060,False,10.609495922224681,31.945575136319906
+2090,2090 Brookshire Katy Drainage District @ Morrison Road,2090,Rain Increment,-95.940939,29.888456,Harris County Flood Control District,2090_2090,False,24.658941289388757,42.621080328101634
+2110,2110 Addicks Dam,2110,Rain Increment,-95.625,29.7907,Harris County Flood Control District,2110_2110,False,3.5147937115107584,12.736771401890879
+2115,2115 Langham Creek @ Clay Rd,2115,Rain Increment,-95.625928,29.835918,Harris County Flood Control District,2115_2115,False,8.380874416757395,17.37465841243762
+2120,2120 Langham Creek @ West Little York Road,2120,Rain Increment,-95.647061,29.867456,Harris County Flood Control District,2120_2120,False,11.831461632383116,21.372142538480713
+2130,2130 Horsepen Creek @ Trailside Drive,2130,Rain Increment,-95.634892,29.883812,Harris County Flood Control District,2130_2130,False,13.61497120016798,22.683978701256514
+2140,2140 Langham Creek @ Longenbaugh Road,2140,Rain Increment,-95.696832,29.895138,Harris County Flood Control District,2140_2140,False,15.923216722056688,26.228231630223444
+2150,2150 South Mayde @ Greenhouse Road,2150,Rain Increment,-95.703888,29.802411,Harris County Flood Control District,2150_2150,False,7.684840323611869,18.46288019040941
+2160,2160 Bear Creek @ Clay Road,2160,Rain Increment,-95.686283,29.830828,Harris County Flood Control District,2160_2160,False,9.042391773132676,19.678033567903487
+2170,2170 South Mayde Creek @ Morton Road,2170,Rain Increment,-95.74048,29.816945,Harris County Flood Control District,2170_2170,False,11.430559315572937,22.183920078373784
+2180,2180 Bear Creek @ FM 529,2180,Rain Increment,-95.769477,29.875125,Harris County Flood Control District,2180_2180,False,17.898278917647236,28.644363687929246
+2185,2185 John Paul Landing,2185,Rain Increment,-95.7872222,29.9102972,Harris County Flood Control District,2185_2185,False,21.963165955891306,32.678276908011014
+2190,2190 South Mayde Creek @ Peek Road,2190,Rain Increment,-95.773611,29.851108,Harris County Flood Control District,2190_2190,False,16.042766795304512,27.084374554764576
+2200,2200 Houston Ship Channel @ Juan Seguin Park,2200,Rain Increment,-95.081873,29.761977,Harris County Flood Control District,2200_2200,False,31.96537577888012,47.41302892886194
+2210,2210 Buffalo Bayou @ Turning Basin,2210,Rain Increment,-95.291331,29.749171,Harris County Flood Control District,2210_2210,False,11.690511806253653,27.282184244052747
+2220,2220 Buffalo Bayou @ Milam Street,2220,Rain Increment,-95.361102,29.764808,Harris County Flood Control District,2220_2220,False,5.098154940572425,21.42425832599393
+2240,2240 Buffalo Bayou @ Shepherd Drive,2240,Rain Increment,-95.408655,29.760145,Harris County Flood Control District,2240_2240,False,0.8178091490240148,17.04396398468388
+2245,2245 Buffalo Bayou @ Woodway Drive,2245,Rain Increment,-95.457926,29.764643,Harris County Flood Control District,2245_2245,False,2.760496936176273,13.322342813336338
+2250,2250 Spring Branch @ Bingle Road,2250,Rain Increment,-95.500348,29.796238,Harris County Flood Control District,2250_2250,False,7.913253746244563,13.449642000932144
+2253,2253 Buttermilk Creek @ Moorberry Lane,2253,Rain Increment,-95.53273,29.815944,Harris County Flood Control District,2253_2253,False,9.802201750622773,14.445602692461982
+2255,2255 Briar Branch @ Campbell Road,2255,Rain Increment,-95.5139,29.78962,Harris County Flood Control District,2255_2255,False,7.461382895492564,12.220859947228009
+2260,2260 Buffalo Bayou @ San Felipe Drive,2260,Rain Increment,-95.505614,29.751207,Harris County Flood Control District,2260_2260,False,3.1449126538164833,8.980287161722293
+2265,2265 Buffalo Bayou @ Piney Point Rd,2265,Rain Increment,-95.523656,29.747136,Harris County Flood Control District,2265_2265,False,2.8621967336717313,7.596847259967709
+2270,2270 Buffalo Bayou @ West Beltway 8,2270,Rain Increment,-95.557476,29.762026,Harris County Flood Control District,2270_2270,False,3.383325662815267,8.163505039860693
+2280,2280 Rummel Creek @ Brittmoore Road,2280,Rain Increment,-95.570092,29.778606,Harris County Flood Control District,2280_2280,False,4.709118585978358,9.987550721759739
+2290,2290 Buffalo Bayou @ Dairy Ashford Road,2290,Rain Increment,-95.606442,29.761597,Harris County Flood Control District,2290_2290,False,2.0788453013248827,9.046139375723179
+2320,2320 Panther Branch @ 1488,2320,Rain Increment,-95.5165171,30.2286884,Woodlands,2320_2320,False,53.162837865401585,60.0622588806096
+2330,2330 Alden Branch @ Alden Bridge,2330,Rain Increment,-95.5256125,30.2179537,Woodlands,2330_2330,False,51.811865277347415,58.81295983289007
+2340,2340 Bear Branch @ FM 2978,2340,Rain Increment,-95.5783366,30.205881,Woodlands,2340_2340,False,49.661482045000234,57.370092092483844
+2350,2350 Woodlands Parkway near McBeth Way,2350,Rain Increment,-95.555996,30.181706,Woodlands,2350_2350,False,47.3116758038134,54.67967840436232
+2360,2360 WJPA Field Office near Research Forest Drive,2360,Rain Increment,-95.491603,30.197423,Woodlands,2360_2360,False,49.785250381731935,56.853582666240044
+2370,2370 Grogans Mill Road near Research Forest Drive,2370,Rain Increment,-95.46585,30.175278,Woodlands,2370_2370,False,47.04893349067932,54.79497609130891
+2380,2380 Grogans Point Rd near Red Sable Point,2380,Rain Increment,-95.481564,30.11718,Woodlands,2380_2380,False,40.841210700328446,48.18869172464226
+2510,2510 Brookshire Creek @ US 90,2510,Rain Increment,-95.9366,29.7862,Waller County,2510_2510,False,15.698079497389099,37.597223554481886
+2520,2520 Bessie Creek @ FM 359,2520,Rain Increment,-96.001468,29.868395,Waller County,2520_2520,False,26.48632473533502,46.73349022829888
+2560,2560 Irons Creek @ FM 529,2560,Rain Increment,-96.083223,29.9134,Waller County,2560_2560,False,35.64802735860817,56.01945892920894
+2580,2580 Clear Creek @ FM 1887,2580,Rain Increment,-96.086459,29.993244,Waller County,2580_2580,False,42.297713222855066,60.72488415548282
+2595,2595 Clear Creek @ US 290 Business,2595,Rain Increment,-96.047,30.0873,Waller County,2595_2595,False,48.901761846676216,64.25299953693747
+3020,3020 I-45 HOV Downtown Terminal,3020,Rain Increment,-95.3566742,29.7423734,TXDOT,3020_3020,False,5.368930684193957,20.98407803635333
+3050,3050 SH-59 @ McGowen,3050,Rain Increment,-95.3653752,29.7399601,TXDOT,3050_3050,False,4.527141984507874,20.100878257344643
+3500,3500 IH 10 West @ Addicks Park and Ride,3500,Rain Increment,-95.6360373,29.7848229,TXDOT,3500_3500,False,2.6406511652698272,12.709898697130853
+3600,3600 FM 529 @ US 290,3600,Rain Increment,-95.5700684,29.8793062,TXDOT,3600_3600,False,14.660392496811566,21.146496725466914
+3640,3640 IH 10 @ Silber,3640,Rain Increment,-95.4557513,29.7811652,TXDOT,3640_3640,False,4.458334325977111,14.699664568288453
+4000,4000 Willow @ Gessner,4000,Rain Increment,-95.540947,29.626055,City of Missouri City,4000_4000,True,0.0,7.309765516935533
+4005,4005 Willow @ Cravens,4005,Rain Increment,-95.5331,29.6299,City of Missouri City,4005_4005,True,0.0,7.193588466372254
+4010,4010 TxDOT Channel,4010,Rain Increment,-95.5175,29.6211,City of Missouri City,4010_4010,False,0.6393004404640442,8.769722994418084
+4015,4015 Cangelosi @ Buffalo Run Park,4015,Rain Increment,-95.517064,29.617965,City of Missouri City,4015_4015,False,0.9747900925653031,9.089836101491633
+4020,4020 Cangelosi @ Texas Parkway,4020,Rain Increment,-95.5272,29.6092,City of Missouri City,4020_4020,False,1.4726065330076747,9.525838322100066
+4025,4025 North Ditch,4025,Rain Increment,-95.5095,29.6071,City of Missouri City,4025_4025,False,2.372106145935919,10.499824555564173
+4030,4030 Lexington @ Hunter’s Trail,4030,Rain Increment,-95.5156,29.5946,City of Missouri City,4030_4030,False,3.4059939781489663,11.45817683828864
+4035,4035 Ditch B-1,4035,Rain Increment,-95.523487,29.591251,City of Missouri City,4035_4035,False,3.4405686902956703,11.51141515009207
+4040,4040 Stafford Run @ Court Road,4040,Rain Increment,-95.550558,29.591141,City of Missouri City,4040_4040,False,2.7031773770504155,10.898962684628591
+4110,4110 Ditch A 22 @ Bournwood,4110,Rain Increment,-95.6234271,29.632817,City of Sugar Land,4110_4110,False,2.0662293594397436,8.417579555392733
+4120,4120 Oyster Creek @ Williams Trace,4120,Rain Increment,-95.6099404,29.6035503,City of Sugar Land,4120_4120,False,3.894296419801111,10.411660332846903
+4130,4130 Oyster Creek @ Lexington Boulevard,4130,Rain Increment,-95.5933423,29.5999099,City of Sugar Land,4130_4130,False,3.2268235649572508,10.229187416366692
+4140,4140 Jane Long lake @ Country Club Boulevard,4140,Rain Increment,-95.6002964,29.6145365,City of Sugar Land,4140_4140,False,2.411417175148618,8.919048459427005
+4150,4150 Oyster Creek @ Dulles Avenue,4150,Rain Increment,-95.5827671,29.5930133,City of Sugar Land,4150_4150,False,3.4215706038417593,10.752290948657725
+4160,4160 Northwest Detention Pond Outlet,4160,Rain Increment,-95.606,29.643,City of Sugar Land,4160_4160,False,0.38989620579867607,6.461177688765489
+4170,4170 Northwest Detention Pond Inlet,4170,Rain Increment,-95.6058166,29.6431109,City of Sugar Land,4170_4170,False,0.3703185445266591,6.4405097433227745
+4270,4270 21st Street @ Harborside,4270,Rain Increment,-94.7923,29.3088,TXDOT,4270_4270,False,71.95862577405494,85.92329607582845
+4350,Texas City EOC,4351,Rain Increment,-94.920899,29.3948834,Texas City,4350_4351,False,56.28981099906668,70.38835759486366
+4400,4400 Ditch B @ Dulles Road,4400,Rain Increment,-95.5820882,29.6058781,City of Sugar Land,4400_4400,False,2.126776851128917,9.335800344504014
+4420,4420 Oyster Creek @ Dam Number 2,4420,Rain Increment,-95.6262692,29.6089763,City of Sugar Land,4420_4420,False,4.638238319214379,10.668271753436006
+4430,4430 Siphon B @ Ditch B,4430,Rain Increment,-95.587571,29.60695,City of Sugar Land,4430_4430,False,2.2727868041963712,9.331361943626966
+4440,4440 Amil Gates @ SH 6,4440,Rain Increment,-95.6376507,29.6067025,City of Sugar Land,4440_4440,False,5.227353340598724,11.520737086939
+4450,4450 East Sugar Creek Ditch @ Sugar Creek,4450,Rain Increment,-95.5904991,29.6247194,City of Sugar Land,4450_4450,False,1.0837325703558969,7.522741489264909
+4460,4460 Ditch 90 A @ Eldridge Road,4460,Rain Increment,-95.6186649,29.6239129,City of Sugar Land,4460_4460,False,2.8363473765669123,8.889107817343103
+4470,4470 Ditch A 22 @ Burney Road,4470,Rain Increment,-95.6340499,29.6294749,City of Sugar Land,4470_4470,False,2.762835045136118,9.40076163430458
+4480,4480 Oyster Creek @ SH 6,4480,Rain Increment,-95.6512804,29.6344838,City of Sugar Land,4480_4480,False,3.2918629030533513,10.326460008163945
+4490,4490 Covington Ditch @ Jess Pirtle,4490,Rain Increment,-95.6271154,29.6346976,City of Sugar Land,4490_4490,False,1.9595972936673174,8.515641376006691
+4495,4495 Ditch A-22 @ Jess Pirtle,4495,Rain Increment,-95.61653,29.63633,City of Sugar Land,4495_4495,False,1.5229767865858432,7.68187002269294
+4505,4505 Ditch H @ University Blvd,4505,Rain Increment,-95.639211,29.554892,City of Sugar Land,4505_4505,False,9.823804376920643,16.50328419257697
+4512,4512 Telfair North Pump Station,4512,Rain Increment,-95.64072,29.58858,City of Sugar Land,4512_4512,False,7.236079154256595,13.326787866428091
+4514,4514 Dawnington Place,4514,Rain Increment,-95.62405,29.556024,City of Sugar Land,4514_4514,False,8.926362753580731,15.797386377838592
+4515,4515 Alcorn Lake Outfall @ Avondale Drive,4515,Rain Increment,-95.6179,29.5546,City of Sugar Land,4515_4515,False,8.775186568838443,15.738916520053484
+4520,4520 Ditch A Outfall,4520,Rain Increment,-95.637787,29.57638,City of Sugar Land,4520_4520,False,7.922783833046936,14.330264187304754
+4525,4525 Ditch E @ Austin Parkway,4525,Rain Increment,-95.619825,29.587076,City of Sugar Land,4525_4525,False,5.861913808744842,12.472481452300272
+4535,4535 Telfair South Pump Station,4535,Rain Increment,-95.65308,29.56831,City of Sugar Land,4535_4535,False,9.615517804468743,15.863927680955182
+4540,4540 Ditch C @ Austin Parkway,4540,Rain Increment,-95.606807,29.57538,City of Sugar Land,4540_4540,False,6.238341400859763,13.211901396644864
+4545,4545 Upper Ditch A @ First Colony Athletic Facility,4545,Rain Increment,-95.607518,29.572574,City of Sugar Land,4545_4545,False,6.543805897248348,13.529137745872593
+4560,4560 Ditch C @ Ditch C1,4560,Rain Increment,-95.602076,29.584742,City of Sugar Land,4560_4560,False,5.108154787771056,12.083341194630188
+4565,4565 Lakes of Austin Park,4565,Rain Increment,-95.58539,29.57144,City of Sugar Land,4565_4565,False,5.659484809746849,13.154554575546717
+4575,4575 Gates @ Steep Bank Creek,4575,Rain Increment,-95.589436,29.567405,City of Sugar Land,4575_4575,False,6.237675611260709,13.660550227217941
+4590,4590 Ditch H @ Ditch F,4590,Rain Increment,-95.638824,29.596707,City of Sugar Land,4590_4590,False,6.3191372303350155,12.47922925111004
+4595,4595 Bullhead Slough @ Easton Ave,4595,Rain Increment,-95.65921,29.60648,City of Sugar Land,4595_4595,False,6.235165400683573,12.927016305061535
+4620,4620 Winding Brook Dr,4620,Rain Increment,-95.65592,29.55686,City of Sugar Land,4620_4620,False,10.698459375098754,17.087159092147537
+4630,4630 Greatwood Parkway,4630,Rain Increment,-95.669,29.56003,City of Sugar Land,4630_4630,False,11.16892482342416,17.488811568801157
+4640,4640 Brazos River @ US 59,4640,Rain Increment,-95.66822,29.56758,City of Sugar Land,4640_4640,False,10.381445046011258,16.76733415633684
+4645,4645 Amherst Court,4645,Rain Increment,-95.67539,29.57333,City of Sugar Land,4645_4645,False,10.160525809117534,16.698997047771456
+4655,4655 New Territory Treatment Plant,4655,Rain Increment,-95.69667,29.578,City of Sugar Land,4655_4655,False,9.90212892454935,17.731195943809652
+4670,4670 New Territory Pump Station,4670,Rain Increment,-95.69631,29.58375,City of Sugar Land,4670_4670,False,9.265578042517623,17.269960065235914
+4680,4680 New Territory Blvd,4680,Rain Increment,-95.67039,29.59136,City of Sugar Land,4680_4680,False,8.227600147110335,14.883737805228295
+4750,4750 59 N @ Peach Creek,4750,Rain Increment,-95.1833,30.2027,TXDOT,4750_4750,False,54.49129642412901,67.85192091862827
+4760,4760 Big Creek @ FM 1994,4760,Rain Increment,-95.7118583,29.4127528,Fort Bend County,4760_4760,False,26.952015132781675,33.765034126159605
+4800,4800 Clinton,4800,Rain Increment,-95.2649054,29.7381223,TXDOT,4800_4800,False,14.248651037879425,29.517280801781187
+4810,4810 I-10 @ 610,4810,Rain Increment,-95.2654737,29.7715016,TXDOT,4810_4810,False,14.330972041906511,30.365973716620733
+4840,4840 Spur 5 @ IH 45,4840,Rain Increment,-95.3366431,29.7271074,TXDOT,4840_4840,False,7.308166347298856,22.469663011268718
+4850,4850 45 S @ HWY 610 HOV,4850,Rain Increment,-95.2864415,29.6948763,TXDOT,4850_4850,False,12.170068733076738,26.93373969525518
+4910,4910 Marys Creek @ Longherridge,4910,Rain Increment,-95.254218,29.540686,Brazoria Drainage District No. 4,4910_4910,False,20.63228352454977,34.25259528584912
+4915,4915 Marys Creek @ Veterans Drive,4915,Rain Increment,-95.290391,29.551567,Brazoria Drainage District No. 4,4915_4915,False,17.284746024674796,30.603717337709345
+4920,4920 Marys Creek @ FM 1128,4920,Rain Increment,-95.330642,29.541382,Brazoria Drainage District No. 4,4920_4920,False,15.867225968128324,27.934195492404747
+4925,4925 Country Place Ditch @ McHard Road,4925,Rain Increment,-95.362669,29.581917,Brazoria Drainage District No. 4,4925_4925,False,10.434202859285818,22.85965159151539
+4935,4935 Cowart Creek Diversion @ Veterans,4935,Rain Increment,-95.2888625,29.5091221,Brazoria Drainage District No. 4,4935_4935,False,21.05649172735414,33.316646702650544
+4940,4940 Hickory Slough @ Mykawa,4940,Rain Increment,-95.294728,29.579771,Brazoria Drainage District No. 4,4940_4940,False,14.824458405504458,28.791684768194184
+4942,4942 Brazoria Drainage District Office,4942,Rain Increment,-95.296259,29.563394,Brazoria Drainage District No. 4,4942_4942,False,15.945147452392524,29.470100243162097
+4945,4945 Hickory Slough @ Max Road,4945,Rain Increment,-95.333361,29.567073,Brazoria Drainage District No. 4,4945_4945,False,13.31832377436324,26.14189215819849
+4947,4947 Hickory Slough @ SH 288,4947,Rain Increment,-95.388233,29.562616,Brazoria Drainage District No. 4,4947_4947,False,11.533401283284636,22.071328735807878
+4952,4952 West Fork Chocolate Bayou @ CR 383,4952,Rain Increment,-95.4319,29.4808,Brazoria Drainage District No. 4,4952_4952,False,18.215910134802712,26.392060795415187
+4954,4954 Rodeo Palms Ditch @ SH 6,4954,Rain Increment,-95.3989,29.4816,Brazoria Drainage District No. 4,4954_4954,False,19.41241148282715,28.016293827740657
+4955,4955 Resoft Park Ditch @ SH 35,4955,Rain Increment,-95.2459,29.4744,Brazoria Drainage District No. 4,4955_4955,False,26.619241888961884,38.96347525336304
+4960,4960 Old Chigger Creek @ SH 35,4960,Rain Increment,-95.246034,29.483618,Brazoria Drainage District No. 4,4960_4960,False,25.80464472719787,38.33729036710459
+4965,4965 LeClaire Ditch @ HWY 35,4965,Rain Increment,-95.256689,29.5163251,Brazoria Drainage District No. 4,4965_4965,False,22.372376407055125,35.426632832195594
+4970,4970 Cowarts Creek @ Cloverfield Road,4970,Rain Increment,-95.238608,29.514303,Brazoria Drainage District No. 4,4970_4970,False,23.745564573202895,37.0306217782489
+4975,4975 Cowarts Creek @ Dixie Farm Road,4975,Rain Increment,-95.24921,29.53087,Brazoria Drainage District No. 4,4975_4975,False,21.72799368608841,35.208493491593686
+4980,4980 Mustang Bayou @ SH 288,4980,Rain Increment,-95.38628,29.525732,Brazoria Drainage District No. 4,4980_4980,False,15.41403379425917,24.99590864069521
+4985,4985 Mustang Bayou @ CR 48,4985,Rain Increment,-95.416673,29.532318,Brazoria Drainage District No. 4,4985_4985,False,13.568405655293562,22.491505018263865
+4990,4990 Veterans @ Hastings-Cannon Road,4990,Rain Increment,-95.288586,29.501974,Brazoria Drainage District No. 4,4990_4990,False,21.72870031570712,33.81811163414117
+5010,5010 Hackberry Gully @ I-10,5010,Rain Increment,-94.864628,29.824951,City of Mont Belvieu,5010_5010,False,53.53799366910436,69.37491972058577
+5030,5030 Cotton Bayou @ Lakes of Champions Boulevard,5030,Rain Increment,-94.843676,29.833484,City of Mont Belvieu,5030_5030,False,55.682892788460705,71.55750999712129
+5050,5050 Friendswood Public Safety,0,Rain Increment,-95.201324,29.497013,City of Friendswood,5050_0,False,27.684410808547064,41.11558822481512
+5100,5100 Chigger Creek @ South Friendswood Drive,5100,Rain Increment,-95.183704,29.504384,City of Friendswood,5100_5100,False,28.446684198272774,42.183235739572446
+5150,5150 Cowarts Creek @ West Castlewood Drive,5150,Rain Increment,-95.198475,29.519511,City of Friendswood,5150_5150,False,26.281594354809794,40.123974903324
+5220,5220 Robinson Bayou @ Egret Bay Boulevard,5220,Rain Increment,-95.079098,29.5224566,City of League City,5220_5220,False,35.95813110132546,50.5164241757943
+5230,5230 Landing Ditch @ West Main (FM 518),5230,Rain Increment,-95.124226,29.500859,City of League City,5230_5230,False,33.34288906905679,47.477832216172146
+5240,5240 Magnolia Creek @ Bay Area Boulevard,5240,Rain Increment,-95.156682,29.494098,City of League City,5240_5240,False,31.21067031043239,45.028610200086874
+5310,5310 Gum Bayou @ Bishops Bridge,5310,Rain Increment,-95.026767,29.506344,City of League City,5310_5310,False,41.30374299410094,55.89231132583821
+5320,5320 Gum Bayou @ FM 646,0,Rain Increment,-95.021653,29.492597,City of League City,5320_0,False,42.421132445531434,56.922252451923974
+5330,5330 Benson Bayou @ FM 646,5330,Rain Increment,-95.073912,29.477635,City of League City,5330_5330,False,38.838698639714664,52.993031780009375
+5340,5340 Bordens Gully @ Hughes Lane,5340,Rain Increment,-95.083094,29.45199,City of League City,5340_5340,False,39.71992092184683,53.536239551507734
+5350,5350 Dickinson Bayou @ HWY 3,5350,Rain Increment,-95.046822,29.45688,City of League City,5350_5350,False,42.29475381596927,56.37594728054719
+6020,TRA Wolf Creek Park,6020,Rain Increment,-95.1486111,30.6663889,Trinity River Authority,6020_6020,False,104.35947600769234,115.57994000179767
+6040,TRA Waterwood,6040,Rain Increment,-95.24986,30.85925,Trinity River Authority,6040_6040,False,123.60540504081953,133.2884190780246
+6060,TRA Wyser,6060,Rain Increment,-95.56619,30.89416,Trinity River Authority,6060_6060,False,125.84856264399055,133.68486849746267
+6070,TRA Harmon,6070,Rain Increment,-95.51022,30.77238,Trinity River Authority,6070_6070,False,112.82260736540803,120.29073984353987
+6080,TRA Midway,6080,Rain Increment,-95.7008,31.0757,Trinity River Authority,6080_6080,False,145.92508015972757,154.38162372229198
+7000,TRA Livingston Dam,7000,Rain Increment,-95.01794,30.6308,Trinity River Authority,7000_7000,False,104.42430232738693,116.98717864526782
+7020,TRA Kickapoo Creek @ Onalaska,7020,Rain Increment,-95.03413,30.85488,Trinity River Authority,7020_7020,False,127.42404596658832,139.0213693148541
+7030,TRA Upper Kickapoo,7030,Rain Increment,-95.05433,31.004,Trinity River Authority,7030_7030,False,142.86297266479184,153.8790247316119
+7040,TRA Chita/Backup Repeater,7040,Rain Increment,-95.21205,30.94316,Trinity River Authority,7040_7040,False,133.31497501630915,143.17939911244733
+7050,TRA Caney Creek @ Fryday,7050,Rain Increment,-95.21205,31.08978,Trinity River Authority,7050_7050,False,149.42026319975477,159.01762311292921
+7060,TRA White Rock Creek,7060,Rain Increment,-95.35861,31.0325,Trinity River Authority,7060_7060,False,141.92469550533278,150.3290758148057
+8000,8000 Fairchilds Creek @ FM 360,8000,Rain Increment,-95.8439299,29.4043438,Fort Bend County,8000_8000,False,32.174075237227996,41.56849485333183
+8001,8001 Rabbs Bayou @ Del Webb Boulevard,8001,Rain Increment,-95.750275,29.556492,Fort Bend County,8001_8001,False,13.251596728646025,23.207811624158644
+8002,8002 Flewellen Creek @ FM 1093,8002,Rain Increment,-95.85089,29.693751,Fort Bend County,8002_8002,False,3.978476354580751,27.729945271034687
+8003,8003 Red Gully @ West Airport,8003,Rain Increment,-95.663698,29.650817,Fort Bend County,8003_8003,False,1.9870496246838862,10.477837181417406
+8004,8004 Oyster Creek @ Mason Road,8004,Rain Increment,-95.744358,29.643246,Fort Bend County,8004_8004,False,4.32324107191491,18.12666326283229
+8005,8005 Willow Fork Diversion @ Mason Road,8005,Rain Increment,-95.743843,29.712468,Fort Bend County,8005_8005,False,0.7765712035459461,17.556525643297977
+8030,8030 Brazos River @ FM 1489,8030,Rain Increment,-95.975556,29.638611,Fort Bend County,8030_8030,False,17.31782113444069,40.19290303715736
+8250,8250 Dutch John Creek @ Brazos Lake Drive,8250,Rain Increment,-95.674831,29.450602,Fort Bend County,8250_8250,False,21.552688803399395,28.48074283116151
+8260,8260 Gapps Slough @ FM 762,8260,Rain Increment,-95.696295,29.5217698,Fort Bend County,8260_8260,False,16.137275160461748,22.482775629031362
+8270,8270 Seaborne Creek @ SH 36,8270,Rain Increment,-95.807326,29.492307,Fort Bend County,8270_8270,False,21.895071708643677,32.05892199081705
+8280,8280 Coon Creek @ Kroesche Road,8280,Rain Increment,-95.846282,29.530165,Fort Bend County,8280_8280,False,18.682005872569704,32.4692053204055
+8320,8320 Buffalo Creek @ FM 1236,8320,Rain Increment,-95.862128,29.349617,Fort Bend County,8320_8320,False,38.47875974834002,47.39887087144339
+8350,8350 San Bernard River @ Highway 59,8350,Rain Increment,-96.01633,29.4371,Fort Bend County,8350_8350,False,35.146111428431794,51.93159010661881
+8405,8405 Brazos River @ Sienna South,8405,Rain Increment,-95.532317,29.463193,Fort Bend County,8405_8405,False,16.95978037390419,25.196090744508954
+8410,8410 Flat Bank Creek @ Sienna Springs Drive,8410,Rain Increment,-95.5625,29.529111,Fort Bend County,8410_8410,False,9.666922349329726,17.69357791243077
+8510,8510 Bessies Creek @ FM 1093,8510,Rain Increment,-95.921111,29.685278,Fort Bend County,8510_8510,False,10.84234267459876,34.52776446595453
+8515,8515 Brookshire Creek @ FM 359,8515,Rain Increment,-95.946011,29.752751,Fort Bend County,8515_8515,False,14.510213800041566,37.60252463944145
+8610,8610 Jones Creek @ FM 723,8610,Rain Increment,-95.811667,29.637778,Fort Bend County,8610_8610,False,6.307901005986179,24.58905051572758
+9010,9010 Highland Bayou @ Avenue J,9010,Rain Increment,-95.080903,29.380543,Galveston County Drainage District No. 1,9010_9010,False,45.052383087139255,58.01714204948662
+9020,9020 Ditch 6 @ Cowan Road,9020,Rain Increment,-95.16345,29.40816,Galveston County Drainage District No. 1,9020_9020,False,37.355585151952276,49.79272984248827
+9030,9030 Dickinson Bayou @ FM 646,9030,Rain Increment,-95.092077,29.43707,Galveston County Drainage District No. 1,9030_9030,False,40.050956030610614,53.623691035835705
+9040,9040 Cloud Bayou @ Highland Road,9040,Rain Increment,-95.102824,29.33548,Galveston County Drainage District No. 1,9040_9040,False,47.31520651014829,59.484510132733185
+9050,9050 Willow Bayou @ Baker Street,9050,Rain Increment,-95.0952778,29.314275,Galveston County Drainage District No. 1,9050_9050,False,49.60761421523451,61.59982174346799
+43304,Elkins Lake,2570,Rain Increment,-95.528452,30.664738,San Jacinto River Authority,43304_2570,False,100.76672629348319,108.29572612642684
+43305,West Fork San Jacinto @ HWY 30,2550,Rain Increment,-95.693096,30.686388,San Jacinto River Authority,43305_2550,False,102.75773865251766,111.336956079598
+43306,Lake Conroe,2500,Rain Increment,-95.561731,30.358632,San Jacinto River Authority,43306_2500,False,66.67316628698646,74.29436769040551
+43307,Lake Creek at Dobbin,2105,Rain Increment,-95.769123,30.371384,San Jacinto River Authority,43307_2105,False,68.85939582591854,78.24359863943316
+43309,Loma,43309,Rain Increment,-95.812067,30.664752,San Jacinto River Authority,43309_43309,False,101.61867560819965,110.84634358647345
+43310,Flamingo Lake,2520,Rain Increment,-95.697541,30.454554,San Jacinto River Authority,43310_2520,False,77.12293933551827,85.89784816036571
+43311,Union Grove,43311,Rain Increment,-95.752711,30.541574,San Jacinto River Authority,43311_43311,False,87.26524510872665,96.31099014084322
+43312,WCFG,43312,Rain Increment,-95.614679,30.698458,San Jacinto River Authority,43312_43312,False,103.98031850940511,112.0862493881888
+43314,Lake Conroe @ 1375,43314,Rain Increment,-95.601186,30.525542,San Jacinto River Authority,43314_43314,False,84.85243919653571,92.87215204879878
+43316,West Sandy Creek,43316,Rain Increment,-95.725493,30.603654,San Jacinto River Authority,43316_43316,False,93.82557323581013,102.65013402535331
+43317,West Caney Creek @ 1375,43317,Rain Increment,-95.678957,30.528351,San Jacinto River Authority,43317_43317,False,85.18422701082156,93.76960671142558
+43318,Lewis Creek,43318,Rain Increment,-95.541033,30.427265,San Jacinto River Authority,43318_43318,False,74.46617512040704,81.93605511898723
+43320,Peach Creek @ FM 3081,43320,Rain Increment,-95.325704,30.430039,San Jacinto River Authority,43320_43320,False,75.48434198408616,85.37464846521026
+43321,Winters Bayou @ TX150,43321,Rain Increment,-95.292435,30.544665,San Jacinto River Authority,43321_43321,False,88.48772815797025,98.47574376406679
